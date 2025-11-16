@@ -1,0 +1,41 @@
+/* reset css mặc định */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* css trang web */
+.main-flex {
+  display: flex;
+  flex-direction: row;
+  margin-top: 10px;
+}
+
+.left-element {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.big-element-item {
+  flex: 1;
+  background-color: bisque;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.small-element {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.small-element-item {
+  background-color: bisque;
+  padding: 20px;
+  width: 150px;
+  text-align: center;
+}
